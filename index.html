@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">WORDS API</div>
+    <ul class="nav-links">
+      <li><a href="#">Introduction</a></li>
+      <li><a href="#">Authentication</a></li>
+      <li><a href="#">words</a></li>
+      <li><a href="#">Rhymes</a></li>
+      <li><a href="#">pronunciation</a></li>
+    </ul>
+  </nav>
+  <main>
+    <h1> Ward info Fetcher</h1>
+    <input type="text" id="wordinput" placeholder="Enter a word....">
+    <select id="detailType">
+      <option value="defintion">Defination</option>
+      <option value="synonyms">synonyms</option>
+      <option value="antonyms">Antonyms</option>
+      <option value="defintion">Defination</option>
+      <option value="example">Examples</option>
+      <option value="Rhymes">Rhymes</option>
+      <option value="frequency">Frequency</option>
+      <option value="pronunciation">Pronunciation</option>
+    </select>
+    <button onclick="fetchWordData()">Fetch</button>
+    <div id="resultBox"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
